@@ -1,0 +1,7 @@
+# Model artifacts
+*.json
+*.pkl
+
+# Python cache
+__pycache__/
+*.pyc
